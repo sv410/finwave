@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #0a0f1e;
+  --navy2: #111827;
+  --navy3: #1a2235;
+  --teal: #00d4aa;
+  --teal2: #00b894;
+  --teal3: rgba(0, 212, 170, 0.15);
+  --lavender: #8b9cf4;
+  --lav2: rgba(139, 156, 244, 0.15);
+  --amber: #ffb347;
+  --red-soft: #ff6b6b;
+  --red2: rgba(255, 107, 107, 0.15);
+  --text1: #f0f4ff;
+  --text2: #a8b2d8;
+  --text3: #5a6a8a;
+  --border: rgba(255, 255, 255, 0.07);
+  --border2: rgba(0, 212, 170, 0.2);
+  --card: rgba(255, 255, 255, 0.04);
+  --card2: rgba(255, 255, 255, 0.07);
+  --font-grotesk: 'Space Grotesk', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  background: var(--navy);
+  color: var(--text1);
+  font-family: var(--font-inter);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator { filter: invert(0.6); cursor: pointer; }
+input, select, textarea { color-scheme: dark; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--navy2); }
+::-webkit-scrollbar-thumb { background: var(--navy3); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text3); }
+
+.font-grotesk { font-family: var(--font-grotesk); }
